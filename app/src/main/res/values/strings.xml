@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Full Player</string>
+    <!-- Основное управление -->
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+    <string name="rewind">-10s</string>
+    <string name="forward">+10s</string>
+    <string name="repeat">Repeat</string>
+    <string name="info">Log Info</string>
+    <string name="time_format">00:00 / 00:00</string>
+    <!-- Метаданные -->
+    <string name="no_title">Unknown Track</string>
+    <string name="no_artist">Unknown Artist</string>
+    <!-- Источники (без SD) -->
+    <string name="play_stream">Stream</string>
+    <string name="play_uri">URI</string>
+    <string name="play_raw">RAW</string>
+</resources>
